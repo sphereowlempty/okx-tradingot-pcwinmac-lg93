@@ -1,4 +1,4 @@
-# 
+# VIP okx trading bot fluxo de trabalho for Mac OS | Ultimato okx trading bot fluxo de trabalho for PC Windows. Featuring API de exchange descentralizada and pools de liquidez DEX — optimized for maximum performance.
 
 
 
